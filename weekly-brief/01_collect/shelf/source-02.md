@@ -1,14 +1,14 @@
 ## source
-OpenSource Fridays — "Coding agents read the repo"
-(Synthetic example data for the ICM Handbook tutorial; not a real publication.)
+AGENTS.md — the open format for guiding coding agents (agents.md)
 
 ## published
-2026-12-02
+unknown
 
 ## claims
-- Two of the three major coding agents now read a context file automatically when a session starts.
-- The author recommends separating step rules from global rules so a change to one does not ripple into the other.
-- The post says neither of the two agents reports which files it actually read during a session.
+- AGENTS.md is a simple, open format for guiding coding agents: a dedicated, predictable place to provide the context and instructions to help AI coding agents work on your project.
+- README.md files are for humans: quick starts, project descriptions, and contribution guidelines.
+- AGENTS.md complements this by containing the extra, sometimes detailed context coding agents need: build steps, tests, and conventions that might clutter a README or aren't relevant to human contributors.
+- Rather than introducing another proprietary file, the authors chose a name and format that could work for anyone; it is compatible with a growing ecosystem of AI coding agents and tools.
 
 ## quote
-"Separate the rules of the step from the rules of the workspace."
+"A dedicated, predictable place to provide the context and instructions to help AI coding agents work on your project."

@@ -2,7 +2,7 @@
 
 Sources for this week's brief:
 
-1. DevTool Weekly, issue 142 — "Where agent instructions live" (synthetic example; devtool.example)
-2. OpenSource Fridays — "Coding agents read the repo" (synthetic example; opensource.example)
+1. Anthropic Engineering — "Effective context engineering for AI agents" (anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+2. AGENTS.md — the open format for guiding coding agents (agents.md)
 
 Write one shelf file per source.

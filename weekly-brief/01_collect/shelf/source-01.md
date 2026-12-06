@@ -1,15 +1,16 @@
 ## source
-DevTool Weekly, issue 142 — "Where agent instructions live"
-(Synthetic example data for the ICM Handbook tutorial; not a real publication.)
+Anthropic Engineering — "Effective context engineering for AI agents"
 
 ## published
-2026-11-30
+2025-09-29
 
 ## claims
-- Instructions for coding agents are moving from chat prompts into files inside the repository.
-- The post describes three patterns: a single context file at the root, numbered folders with one file per task, and a shared folder for rules every step reads.
-- Teams that keep instructions in a repository report that the instructions can be reviewed in a pull request; prompts cannot be reviewed.
-- Some teams let instructions go stale for weeks and the agent then follows rules nobody meant anymore.
+- Context engineering is the set of strategies for curating and maintaining the optimal set of tokens during LLM inference, and Anthropic views it as the natural progression of prompt engineering.
+- As agents operate over multiple turns of inference and longer time horizons, strategies are needed for managing the entire context state: system instructions, tools, MCP, external data, message history.
+- Needle-in-a-haystack style benchmarking has uncovered context rot: as the number of tokens in the context window increases, the model's ability to accurately recall information from that context decreases.
+- Context must be treated as a finite resource with diminishing marginal returns; LLMs have an "attention budget" that they draw on when parsing large volumes of context.
+- Anthropic describes a "just in time" approach: agents maintain lightweight identifiers (file paths, stored queries, web links) and use them to dynamically load data into context at runtime using tools.
+- Folder hierarchies, naming conventions, and timestamps all provide important signals that help both humans and agents understand how and when to utilize information.
 
 ## quote
-"An instruction in a file can be reviewed. An instruction in a prompt cannot."
+"Context, therefore, must be treated as a finite resource with diminishing marginal returns."

@@ -33,9 +33,15 @@ A 300–400 word brief and a `03_check/report.md` that starts with `pass:`.
 
 The workspace instructions (`CONTEXT.md`, `task.md`, `check.md`,
 `catalog.md`, `style.md`) are the real files. The run artifacts — the shelf
-sources, `brief.md`, and `report.md` — are reconstructed demonstration
-content, not captured from a live agent session. The sources are synthetic
-example data on reserved domains (`devtool.example`, `opensource.example`).
+sources, `brief.md`, and `report.md` — come from a real execution: on
+2026-12-06 an AI agent followed exactly these files, collected the two
+sources named in `01_collect/input.md` (an Anthropic engineering post and
+the AGENTS.md format page), drafted the brief from the shelf only, and
+wrote the support table. All three step checks passed on that run.
+
+`examples/failed-run/` is different: it holds teaching reconstructions on
+synthetic data (reserved domains `devtool.example`, `opensource.example`),
+kept because the two failures show what the check steps catch.
 
 ## Further reading
 
