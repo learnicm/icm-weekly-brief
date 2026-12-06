@@ -1,42 +1,42 @@
 # icm-weekly-brief
 
-The worked example from the [ICM Handbook](https://learnicm.com/examples): a complete
-ICM pipeline workspace that produces a weekly brief — collect sources, draft from
-the collected material only, then check every factual sentence against it.
+A complete, copyable ICM workspace: the weekly-brief pipeline from the
+[ICM Handbook](https://learnicm.com/examples). It collects sources, drafts a
+brief from the collected material only, and checks every factual sentence
+against the evidence.
 
-```
-weekly-brief/
-├── CONTEXT.md
-├── catalog.md
-├── 01_collect/
-│   ├── task.md
-│   ├── check.md
-│   ├── input.md
-│   └── shelf/
-│       ├── source-01.md
-│       └── source-02.md
-├── 02_draft/
-│   ├── task.md
-│   ├── check.md
-│   └── brief.md
-├── 03_check/
-│   ├── task.md
-│   ├── check.md
-│   └── report.md
-└── _shared/
-    └── style.md
-```
+## Quick start
 
-## How to use it
+1. Open `weekly-brief/` in your AI agent.
+2. Read `CONTEXT.md` first — it holds the rules that apply everywhere.
+3. Run the three numbered folders in order, one at a time:
+   `01_collect` → `02_draft` → `03_check`. Each step ends with a one-line
+   `pass:` / `fail:` verdict in its `check.md`; let the verdict decide when
+   to move on.
 
-Point your agent at `CONTEXT.md` first. It holds the rules that apply everywhere.
-Each numbered folder holds `task.md` (what to read, write, and refuse) and
-`check.md` (one line each, `pass:` / `fail:`). Run the folders in order, one at a
-time, and let the check verdict decide when to move on.
+## Structure
 
-## A note on the content
+- `weekly-brief/` — the workspace itself: `CONTEXT.md`, `catalog.md`, three
+  step folders, and `_shared/style.md`.
+- `examples/failed-run/` — the two failures from the demonstration runs, kept
+  as teaching examples:
+  - `01-missing-published/` — a shelf file saved without the `## published`
+    heading; the check caught it and the task file gained the fix line.
+  - `02-unsupported-claim/` — a brief sentence that is true but supported by
+    nothing in the shelf; the check report ends in `fail:`.
 
-`01_collect/shelf/`, `02_draft/brief.md` and `03_check/report.md` hold the output of
-the demonstration run described on the site. The source material is sample data.
-`report.md` ends in `fail:` on purpose — it shows the one kind of failure the check
-step exists to catch: a sentence that is true but supported by nothing in the shelf.
+## Expected result
+
+A 300–400 word brief and a `03_check/report.md` that starts with `pass:`.
+
+## Data disclosure
+
+The workspace instructions (`CONTEXT.md`, `task.md`, `check.md`,
+`catalog.md`, `style.md`) are the real files. The run artifacts — the shelf
+sources, `brief.md`, and `report.md` — are reconstructed demonstration
+content, not captured from a live agent session. The sources are synthetic
+example data on reserved domains (`devtool.example`, `opensource.example`).
+
+## Further reading
+
+https://learnicm.com/examples

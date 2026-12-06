@@ -5,7 +5,6 @@ Names only. Content lives in the files themselves.
 ## Root
 - CONTEXT.md — rules for every step
 - catalog.md — this file
-- README.md — what this workspace is
 
 ## 01_collect
 - task.md — what the collect step reads, writes, refuses

@@ -1,5 +1,6 @@
 ## source
 OpenSource Fridays — "Coding agents read the repo"
+(Synthetic example data for the ICM Handbook tutorial; not a real publication.)
 
 ## published
 2026-12-02

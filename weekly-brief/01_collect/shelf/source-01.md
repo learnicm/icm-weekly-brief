@@ -1,5 +1,6 @@
 ## source
 DevTool Weekly, issue 142 — "Where agent instructions live"
+(Synthetic example data for the ICM Handbook tutorial; not a real publication.)
 
 ## published
 2026-11-30
