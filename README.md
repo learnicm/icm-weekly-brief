@@ -35,8 +35,9 @@ agent at it. No package, no build step, no runtime.
 
 ## Structure
 
-- `weekly-brief/` — the workspace itself: `CONTEXT.md`, `catalog.md`, three
-  step folders, and `_shared/style.md`.
+- `weekly-brief/` — the workspace itself: `AGENTS.md` (the entry file that
+  says where to start), `CONTEXT.md`, `catalog.md`, three step folders, and
+  `_shared/style.md`.
 - `skills/weekly-brief-pipeline/` — the same pipeline as an agent skill, for
   agents that load skills rather than files. It ships with the plugin and
   points at `weekly-brief/`.
