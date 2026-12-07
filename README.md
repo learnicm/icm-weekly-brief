@@ -7,13 +7,15 @@ against the evidence.
 
 ## Install
 
-**One step**, in Claude Code 2.1.275 or later:
+**One step**, in a Claude Code version that supports one-step plugin installs
+(the `claude plugin validate` command in this repo asks for this line on
+Claude Code 2.1.275 and later; tested here on 2.1.332):
 
 ```
 /plugin install icm-weekly-brief --marketplace learnicm/icm-weekly-brief
 ```
 
-**Or from a shell:**
+**Or from a shell** (works on any Claude Code version with plugin support):
 
 ```
 claude plugin marketplace add learnicm/icm-weekly-brief
