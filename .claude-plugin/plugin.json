@@ -1,0 +1,19 @@
+{
+  "name": "icm-weekly-brief",
+  "displayName": "ICM Weekly Brief Workspace",
+  "description": "A three-step weekly brief pipeline - collect, draft, check - laid out as numbered folders where every step ends in a one-line pass/fail check. Ships the worked example workspace with its real run artifacts and two failure cases.",
+  "author": {
+    "name": "ICM Handbook",
+    "url": "https://learnicm.com/"
+  },
+  "homepage": "https://learnicm.com/examples",
+  "repository": "https://github.com/learnicm/icm-weekly-brief",
+  "license": "MIT",
+  "keywords": [
+    "icm",
+    "agent-workspace",
+    "context-engineering",
+    "weekly-brief",
+    "markdown"
+  ]
+}

@@ -5,6 +5,25 @@ A complete, copyable ICM workspace: the weekly-brief pipeline from the
 brief from the collected material only, and checks every factual sentence
 against the evidence.
 
+## Install
+
+**One step**, in Claude Code 2.1.275 or later:
+
+```
+/plugin install icm-weekly-brief --marketplace learnicm/icm-weekly-brief
+```
+
+**Or from a shell:**
+
+```
+claude plugin marketplace add learnicm/icm-weekly-brief
+claude plugin install icm-weekly-brief@icm-handbook
+```
+
+**Or install nothing.** The workspace is a folder of markdown. Clone the repo
+or download the zip, copy `weekly-brief/` into your project, and point your
+agent at it. No package, no build step, no runtime.
+
 ## Quick start
 
 1. Open `weekly-brief/` in your AI agent.
@@ -18,6 +37,9 @@ against the evidence.
 
 - `weekly-brief/` — the workspace itself: `CONTEXT.md`, `catalog.md`, three
   step folders, and `_shared/style.md`.
+- `skills/weekly-brief-pipeline/` — the same pipeline as an agent skill, for
+  agents that load skills rather than files. It ships with the plugin and
+  points at `weekly-brief/`.
 - `examples/failed-run/` — the two failures from the demonstration runs, kept
   as teaching examples:
   - `01-missing-published/` — a shelf file saved without the `## published`

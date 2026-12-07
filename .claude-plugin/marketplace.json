@@ -1,0 +1,15 @@
+{
+  "name": "icm-handbook",
+  "description": "ICM workspace templates and worked examples from ICM Handbook (learnicm.com).",
+  "owner": {
+    "name": "ICM Handbook",
+    "url": "https://learnicm.com/"
+  },
+  "plugins": [
+    {
+      "name": "icm-weekly-brief",
+      "source": "./",
+      "description": "A three-step weekly brief pipeline with one-line pass/fail checks, plus the real run artifacts and two failure cases."
+    }
+  ]
+}
